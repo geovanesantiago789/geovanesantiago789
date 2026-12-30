@@ -12,6 +12,10 @@
       <img src="https://img.shields.io/badge/Live%20Report-Auditoria%20FinOps%20HTML-0EA5E9?style=for-the-badge&logo=databricks&logoColor=white" alt="Ver Relatório Executivo FinOps Ao Vivo" />
     </a>
     &nbsp;
+    <a href="https://www.linkedin.com/in/geovane-santiago-dev/">
+      <img src="https://img.shields.io/badge/LinkedIn-geovane--santiago--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar no LinkedIn" />
+    </a>
+    &nbsp;
     <a href="mailto:geovanesantiago789@gmail.com">
       <img src="https://img.shields.io/badge/Contato-geovanesantiago789%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar E-mail" />
     </a>
@@ -167,6 +171,6 @@ Qualquer avaliador técnico consegue clonar e validar cada projeto em menos de u
 ---
 
 <div align="center">
-  <b>Quer conversar sobre uma oportunidade em Backend, Full-Stack, Dados/FinOps ou Confiabilidade (Estágio / Júnior)?</b><br />
-  Entre em contato diretamente por e-mail em <a href="mailto:geovanesantiago789@gmail.com"><b>geovanesantiago789@gmail.com</b></a>.
+  <b>Quer conversar sobre uma oportunidade em Backend, Full-Stack, Dados/FinOps ou Confiabilidade?</b><br />
+  Conecte-se comigo no <a href="https://www.linkedin.com/in/geovane-santiago-dev/"><b>LinkedIn (/in/geovane-santiago-dev)</b></a> ou envie um e-mail direto para <a href="mailto:geovanesantiago789@gmail.com"><b>geovanesantiago789@gmail.com</b></a>.
 </div>
