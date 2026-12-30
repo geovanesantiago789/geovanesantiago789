@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 206" width="920" height="206" role="img" aria-label="4 Pilares de Engenharia Aplicados nos Projetos">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="918.5" height="204.5" rx="16" fill="#070B14" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Pillar 1 -->
+  <g transform="translate(18, 18)">
+    <rect x="0" y="0" width="208" height="170" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="16" y="0" width="64" height="3" rx="1.5" fill="#0EA5E9"/>
+    <text x="16" y="29" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">01 · RESILIÊNCIA</text>
+    <text x="16" y="51" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Integridade &amp; Estado</text>
+    <text x="16" y="78" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Idempotency-Key nativa</text>
+    <text x="16" y="100" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Exponential Backoff + DLQ</text>
+    <text x="16" y="122" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• SQLite WAL BEGIN IMMEDIATE</text>
+    <text x="16" y="144" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Lock atômico concorrente</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(242, 18)">
+    <rect x="0" y="0" width="208" height="170" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="16" y="0" width="64" height="3" rx="1.5" fill="#8B5CF6"/>
+    <text x="16" y="29" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#A78BFA">02 · APPSEC &amp; OWASP</text>
+    <text x="16" y="51" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Segurança por Padrão</text>
+    <text x="16" y="78" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• HMAC-SHA256 Anti-Replay</text>
+    <text x="16" y="100" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Filtro ativo Anti-SSRF</text>
+    <text x="16" y="122" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Strict CSP (Zero-CDN XSS)</text>
+    <text x="16" y="144" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Defesa CSV-Injection &amp; Bandit</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(466, 18)">
+    <rect x="0" y="0" width="208" height="170" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="16" y="0" width="64" height="3" rx="1.5" fill="#10B981"/>
+    <text x="16" y="29" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#34D399">03 · FINOPS &amp; DADOS</text>
+    <text x="16" y="51" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Precisão Auditável</text>
+    <text x="16" y="78" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Zero float em valores (R$)</text>
+    <text x="16" y="100" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Decimal ROUND_HALF_EVEN</text>
+    <text x="16" y="122" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Auditoria MDR &amp; SLA D+N</text>
+    <text x="16" y="144" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Outliers via MAD Z-Score</text>
+  </g>
+
+  <!-- Pillar 4 -->
+  <g transform="translate(690, 18)">
+    <rect x="0" y="0" width="212" height="170" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="16" y="0" width="64" height="3" rx="1.5" fill="#F59E0B"/>
+    <text x="16" y="29" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24">04 · SRE &amp; QUALIDADE</text>
+    <text x="16" y="51" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Operação Observável</text>
+    <text x="16" y="78" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Burn Rate Google SRE 6x/14.4x</text>
+    <text x="16" y="100" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• MTTA, MTTR &amp; Postmortem .md</text>
+    <text x="16" y="122" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Erros RFC 7807 + X-Request-ID</text>
+    <text x="16" y="144" font-family="'Segoe UI', -apple-system, Roboto, Arial, sans-serif" font-size="12" fill="#94A3B8">• Suítes Pytest &amp; node:test em CI</text>
+  </g>
+</svg>
